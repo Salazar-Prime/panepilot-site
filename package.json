@@ -1,0 +1,21 @@
+{
+  "name": "panepilot-landing-page",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "The single-page product site for PanePilot.",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "build": "vite build",
+    "preview": "vite preview --host 127.0.0.1",
+    "check": "node scripts/check.mjs"
+  },
+  "dependencies": {
+    "@fontsource-variable/bricolage-grotesque": "5.2.9",
+    "@fontsource-variable/manrope": "5.2.8",
+    "@fontsource/fragment-mono": "5.2.8"
+  },
+  "devDependencies": {
+    "vite": "6.4.3"
+  }
+}
