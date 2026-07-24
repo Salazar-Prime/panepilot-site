@@ -1,6 +1,6 @@
 # PanePilot landing page
 
-The private staging repository for PanePilot's single-page product site.
+The public source repository for PanePilot's single-page product site.
 
 ## Local development
 
@@ -14,17 +14,16 @@ npm run dev
 Use `npm run check` for structural and accessibility guards, and `npm run build`
 to create the production site in `dist/`.
 
-## Publishing later
+## Deployment
 
-The GitHub Pages workflow is intentionally guarded while this repository is
-private. Personal-account GitHub Pages sites cannot use private access control.
+The production build is published from the `gh-pages` branch:
 
-When the site is ready to be public:
-
-1. Change this repository's visibility to public.
-2. Move `deployment/pages.yml` to `.github/workflows/pages.yml` and commit it.
-3. Open **Settings → Pages** and select **GitHub Actions** as the source.
-4. Run **Deploy PanePilot landing page** from the Actions tab.
+```bash
+npm ci
+npm run check
+npm run build
+```
 
 The Vite build uses relative asset paths, so it works at the project URL without
-a repository-name-specific base path.
+a repository-name-specific base path. `deployment/pages.yml` is retained as an
+optional GitHub Actions deployment template for a future automated workflow.
