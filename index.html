@@ -1,0 +1,471 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="PanePilot is desktop mission control for local and SSH projects worked on by people and coding agents."
+    />
+    <meta name="theme-color" content="#edf1ec" />
+    <meta property="og:title" content="PanePilot — Know when your agents need you" />
+    <meta
+      property="og:description"
+      content="Projects, persistent terminals, agent attention, files, and history in one desktop control room."
+    />
+    <meta property="og:type" content="website" />
+    <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
+    <title>PanePilot — Desktop mission control for coding agents</title>
+    <script type="module" crossorigin src="./assets/index-Dc0t6kY7.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-CvniLqWw.css">
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header" data-header>
+      <a class="brand" href="#top" aria-label="PanePilot home">
+        <span class="brand-mark" aria-hidden="true">
+          <span></span><span></span><span></span>
+        </span>
+        <span>PanePilot</span>
+      </a>
+
+      <button
+        class="menu-toggle"
+        type="button"
+        aria-label="Open navigation"
+        aria-controls="site-navigation"
+        aria-expanded="false"
+        data-menu-toggle
+      >
+        <span></span><span></span>
+      </button>
+
+      <nav class="site-nav" id="site-navigation" aria-label="Primary" data-menu>
+        <a href="#control-room">Control room</a>
+        <a href="#signals">Signals</a>
+        <a href="#capabilities">Capabilities</a>
+        <a
+          class="nav-github"
+          href="https://github.com/Salazar-Prime/PanePilot"
+          target="_blank"
+          rel="noreferrer"
+        >
+          GitHub
+          <span aria-hidden="true">↗</span>
+        </a>
+      </nav>
+    </header>
+
+    <main id="main">
+      <section class="hero" id="top">
+        <div class="hero-copy reveal">
+          <p class="eyebrow">
+            <span class="live-pip" aria-hidden="true"></span>
+            Desktop mission control for coding agents
+          </p>
+          <h1>
+            Your agents are working.
+            <span>Know when they need you.</span>
+          </h1>
+          <p class="hero-summary">
+            PanePilot brings local and SSH projects, persistent terminals,
+            Codex and Claude attention states, files, and conversation history
+            into one calm desktop workspace.
+          </p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#control-room">
+              Enter the control room
+              <span aria-hidden="true">↓</span>
+            </a>
+            <a
+              class="button button-quiet"
+              href="https://github.com/Salazar-Prime/PanePilot"
+              target="_blank"
+              rel="noreferrer"
+            >
+              View source
+              <span aria-hidden="true">↗</span>
+            </a>
+          </div>
+          <p class="hero-note">
+            Open source <span aria-hidden="true">/</span> Local-first
+            <span aria-hidden="true">/</span> Built for people and agents
+          </p>
+        </div>
+
+        <div class="hero-console-stage reveal" id="control-room" data-reveal-delay="1">
+          <div class="hero-console">
+            <div class="console-beacon" aria-hidden="true">
+              <span></span>
+              needs input
+            </div>
+            <div class="app-window">
+            <div class="app-topbar">
+              <div class="app-wordmark">
+                <span class="mini-mark" aria-hidden="true"></span>
+                PanePilot
+              </div>
+              <div class="project-switch">
+                <span>Project type</span>
+                <strong>Terminal</strong>
+                <span aria-hidden="true">⌄</span>
+              </div>
+              <div class="window-controls" aria-hidden="true">
+                <span></span><span></span><span></span>
+              </div>
+            </div>
+
+            <div class="app-body">
+              <aside class="app-sidebar" aria-label="Demo project picker">
+                <p class="sidebar-label">Connections</p>
+                <div class="connection-row">
+                  <span class="connection-icon" aria-hidden="true">⌂</span>
+                  <strong>Local machine</strong>
+                  <span class="connection-count">2</span>
+                </div>
+                <button
+                  class="project-row is-active"
+                  type="button"
+                  data-demo-project="atlas"
+                  aria-pressed="true"
+                >
+                  <span class="status-dot status-amber" aria-hidden="true"></span>
+                  <span>
+                    <strong>Atlas API</strong>
+                    <small>Codex needs input</small>
+                  </span>
+                  <b aria-label="One item needs attention">1</b>
+                </button>
+                <button
+                  class="project-row"
+                  type="button"
+                  data-demo-project="launchpad"
+                  aria-pressed="false"
+                >
+                  <span class="status-dot status-blue" aria-hidden="true"></span>
+                  <span>
+                    <strong>Launchpad</strong>
+                    <small>Response ready</small>
+                  </span>
+                </button>
+
+                <div class="connection-row remote">
+                  <span class="connection-icon" aria-hidden="true">⌁</span>
+                  <strong>gpu-lab</strong>
+                  <span class="connection-count">1</span>
+                </div>
+                <button
+                  class="project-row"
+                  type="button"
+                  data-demo-project="signals"
+                  aria-pressed="false"
+                >
+                  <span class="status-dot status-green" aria-hidden="true"></span>
+                  <span>
+                    <strong>Signals</strong>
+                    <small>Claude is running</small>
+                  </span>
+                </button>
+              </aside>
+
+              <div class="app-workspace">
+                <div class="workspace-head">
+                  <div>
+                    <span class="workspace-kicker" data-demo-location>
+                      Local machine
+                    </span>
+                    <h2 data-demo-title>Atlas API</h2>
+                  </div>
+                  <button class="new-terminal" type="button" tabindex="-1">
+                    <span aria-hidden="true">＋</span>
+                    New terminal
+                  </button>
+                </div>
+
+                <div class="workspace-tabs" aria-label="Product areas">
+                  <span class="is-active">Terminal</span>
+                  <span>Files</span>
+                  <span>History</span>
+                </div>
+
+                <div class="terminal-panel">
+                  <div class="terminal-tabs">
+                    <span class="terminal-tab is-active">
+                      <i class="status-dot status-amber"></i>
+                      codex-review
+                    </span>
+                    <span class="terminal-tab">
+                      <i class="status-dot status-green"></i>
+                      claude-tests
+                    </span>
+                    <span class="terminal-tab">
+                      <i class="status-dot status-neutral"></i>
+                      shell
+                    </span>
+                  </div>
+                  <div class="terminal-screen" aria-live="polite">
+                    <p><span class="prompt">~/atlas-api</span> <span class="branch">main*</span></p>
+                    <p class="terminal-muted">✓ Inspected the authentication flow</p>
+                    <p class="terminal-muted">✓ Updated 4 focused tests</p>
+                    <p class="terminal-response" data-demo-response>
+                      The token rotation is ready. Should I also migrate the
+                      two legacy refresh-token records?
+                    </p>
+                    <div class="response-box">
+                      <span data-demo-placeholder>Reply to Codex…</span>
+                      <button type="button" tabindex="-1">Send ↵</button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="app-statusbar">
+              <span><i class="status-dot status-amber"></i> 1 needs input</span>
+              <span><i class="status-dot status-green"></i> 2 working</span>
+              <span><i class="status-dot status-blue"></i> 1 response ready</span>
+              <span class="statusbar-spacer"></span>
+              <span>3 projects</span>
+            </div>
+            </div>
+            <p class="console-caption">
+              <span>Live product model</span>
+              Choose a project in the sidebar
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="proof-strip" aria-label="PanePilot essentials">
+        <p><span>01</span> Local + SSH</p>
+        <p><span>02</span> tmux-backed</p>
+        <p><span>03</span> Codex + Claude</p>
+        <p><span>04</span> Read-only archives</p>
+      </section>
+
+      <section class="signals-section" id="signals">
+        <div class="section-intro reveal">
+          <p class="section-label">Signal discipline</p>
+          <h2>Attention,<br />not activity.</h2>
+          <p>
+            An open terminal is not the same as a working agent. PanePilot tracks
+            the current turn, keeps questions sticky, and brings the right project
+            forward when a human decision is blocking progress.
+          </p>
+        </div>
+
+        <div class="signal-board reveal" data-reveal-delay="1">
+          <div class="signal-route" aria-hidden="true">
+            <span class="route-line"></span>
+            <span class="route-pulse"></span>
+          </div>
+
+          <div class="signal-list" role="tablist" aria-label="Agent lifecycle states">
+            <button
+              class="signal-button is-active"
+              type="button"
+              role="tab"
+              aria-selected="true"
+              data-signal="needs-input"
+            >
+              <span class="signal-index">Human</span>
+              <i class="status-dot status-amber"></i>
+              <span>
+                <strong>Needs input</strong>
+                <small>A question or permission prompt is waiting.</small>
+              </span>
+            </button>
+            <button
+              class="signal-button"
+              type="button"
+              role="tab"
+              aria-selected="false"
+              data-signal="running"
+            >
+              <span class="signal-index">Agent</span>
+              <i class="status-dot status-green"></i>
+              <span>
+                <strong>Running</strong>
+                <small>The current turn is generating or using tools.</small>
+              </span>
+            </button>
+            <button
+              class="signal-button"
+              type="button"
+              role="tab"
+              aria-selected="false"
+              data-signal="response-ready"
+            >
+              <span class="signal-index">Review</span>
+              <i class="status-dot status-blue"></i>
+              <span>
+                <strong>Response ready</strong>
+                <small>The answer is finished and ready to review.</small>
+              </span>
+            </button>
+            <button
+              class="signal-button"
+              type="button"
+              role="tab"
+              aria-selected="false"
+              data-signal="idle"
+            >
+              <span class="signal-index">Standby</span>
+              <i class="status-dot status-neutral"></i>
+              <span>
+                <strong>Idle</strong>
+                <small>The agent is open, but no turn is running.</small>
+              </span>
+            </button>
+          </div>
+
+          <div class="signal-readout" role="tabpanel" aria-live="polite">
+            <span class="readout-code" data-signal-code>needs-input</span>
+            <p class="readout-title" data-signal-title>Nothing disappears quietly.</p>
+            <p data-signal-copy>
+              Questions stay amber until you answer or a structured provider
+              event proves execution continued.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="capabilities-section" id="capabilities">
+        <div class="capability-heading reveal">
+          <p class="section-label">The whole working context</p>
+          <h2>One pane from prompt to project.</h2>
+        </div>
+
+        <article class="capability capability-connections reveal">
+          <div class="capability-number">Local / Remote</div>
+          <div class="capability-copy">
+            <h3>One map for every machine.</h3>
+            <p>
+              Projects stay grouped by connection, whether the folder is on your
+              laptop or behind an SSH alias. Jump directly to the terminal that
+              needs attention.
+            </p>
+          </div>
+          <div class="connection-map" aria-hidden="true">
+            <div class="map-origin"><span></span>you</div>
+            <div class="map-path path-one"></div>
+            <div class="map-path path-two"></div>
+            <div class="map-node node-local"><span>⌂</span> local</div>
+            <div class="map-node node-remote"><span>⌁</span> gpu-lab</div>
+          </div>
+        </article>
+
+        <article class="capability capability-terminals reveal">
+          <div class="capability-number">Persistent by design</div>
+          <div class="capability-copy">
+            <h3>Terminals outlive the window.</h3>
+            <p>
+              Each terminal gets its own tmux session when available. Close
+              PanePilot, reconnect later, and find the work exactly where it was.
+            </p>
+          </div>
+          <div class="terminal-stack" aria-hidden="true">
+            <div class="stack-card stack-back">
+              <span>shell</span><i class="status-dot status-neutral"></i>
+            </div>
+            <div class="stack-card stack-middle">
+              <span>claude-tests</span><i class="status-dot status-green"></i>
+            </div>
+            <div class="stack-card stack-front">
+              <span>codex-review</span><i class="status-dot status-amber"></i>
+              <strong>attached</strong>
+            </div>
+          </div>
+        </article>
+
+        <article class="capability capability-context reveal">
+          <div class="capability-number">Context attached</div>
+          <div class="capability-copy">
+            <h3>Files, history, and repository stay close.</h3>
+            <p>
+              Browse project files, open path-like terminal output, and search
+              complete local Codex and Claude conversation archives without
+              modifying provider-owned data.
+            </p>
+          </div>
+          <div class="context-search" aria-hidden="true">
+            <div class="search-bar">
+              <span>⌕</span>
+              <span>token rotation</span>
+              <kbd>⌘ K</kbd>
+            </div>
+            <div class="search-result">
+              <span class="result-provider">CODEX</span>
+              <strong>Authentication refactor</strong>
+              <p>…the <mark>token rotation</mark> is ready. Should I also…</p>
+            </div>
+            <div class="search-result second">
+              <span class="result-provider claude">CLAUDE</span>
+              <strong>Regression test plan</strong>
+              <p>Added coverage for the <mark>token rotation</mark> path…</p>
+            </div>
+          </div>
+        </article>
+      </section>
+
+      <section class="guardrails-section">
+        <div class="guardrail-flag reveal" aria-hidden="true">
+          <span>!</span>
+        </div>
+        <div class="guardrail-copy reveal" data-reveal-delay="1">
+          <p class="section-label">Power with guardrails</p>
+          <h2>Fast does not have to mean careless.</h2>
+          <p>
+            Dangerous permission bypass is per terminal, off by default, and
+            visibly marked. Port forwards bind to localhost. Deletion requires a
+            stopped session and provider conversation archives remain untouched.
+          </p>
+        </div>
+        <ul class="guardrail-list reveal" data-reveal-delay="2">
+          <li><span aria-hidden="true">✓</span> Explicit launch confirmation</li>
+          <li><span aria-hidden="true">✓</span> Loopback-only SSH forwards</li>
+          <li><span aria-hidden="true">✓</span> Non-destructive archive flow</li>
+          <li><span aria-hidden="true">✓</span> Read-only provider history</li>
+        </ul>
+      </section>
+
+      <section class="closing-section">
+        <div class="closing-route" aria-hidden="true">
+          <span class="closing-dot"></span>
+          <span class="closing-line"></span>
+          <span class="closing-plane">⌁</span>
+        </div>
+        <p class="section-label reveal">PanePilot</p>
+        <h2 class="reveal">
+          Keep every agent<br />
+          in your peripheral vision.
+        </h2>
+        <p class="closing-copy reveal">
+          Your projects already have terminals. Give them a control room.
+        </p>
+        <a
+          class="button button-primary closing-button reveal"
+          href="https://github.com/Salazar-Prime/PanePilot"
+          target="_blank"
+          rel="noreferrer"
+        >
+          Follow PanePilot on GitHub
+          <span aria-hidden="true">↗</span>
+        </a>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <a class="brand footer-brand" href="#top">
+        <span class="brand-mark" aria-hidden="true">
+          <span></span><span></span><span></span>
+        </span>
+        <span>PanePilot</span>
+      </a>
+      <p>Desktop mission control for projects worked on by people and agents.</p>
+      <p>© <span data-year></span> PanePilot</p>
+    </footer>
+
+  </body>
+</html>
